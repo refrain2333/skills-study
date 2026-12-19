@@ -81,6 +81,27 @@ description: "介绍上下文工程、运行框架、多智能体架构和智能
 
 这些技能强调可迁移原则，适用于支持自定义指令或技能机制的智能体平台。
 
+## 技能文件路径
+
+- 上下文基础知识：`skills/context-fundamentals/SKILL.md`
+- 上下文退化：`skills/context-degradation/SKILL.md`
+- 上下文压缩：`skills/context-compression/SKILL.md`
+- 多智能体协作：`skills/multi-agent-patterns/SKILL.md`
+- 长任务提示：`skills/long-horizon-prompting/SKILL.md`
+- 记忆系统：`skills/memory-systems/SKILL.md`
+- 文件系统上下文：`skills/filesystem-context/SKILL.md`
+- 托管智能体：`skills/hosted-agents/SKILL.md`
+- 工具设计：`skills/tool-design/SKILL.md`
+- 上下文优化：`skills/context-optimization/SKILL.md`
+- 模型自管上下文：`skills/self-managed-context/SKILL.md`
+- 潜在简报：`skills/latent-briefing/SKILL.md`
+- 智能体评估：`skills/evaluation/SKILL.md`
+- 高级评估：`skills/advanced-evaluation/SKILL.md`
+- 运行框架工程：`skills/harness-engineering/SKILL.md`
+- 自我改进循环：`skills/self-improvement-loops/SKILL.md`
+- 项目开发：`skills/project-development/SKILL.md`
+- BDI 心智状态：`skills/bdi-mental-states/SKILL.md`
+
 ## 参考
 
 十八项技能的中文正文和目录均可从[技能目录](README.md#技能目录)进入。`SKILL.md` 是每项技能唯一的规范文件。

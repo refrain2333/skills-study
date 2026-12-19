@@ -11,7 +11,7 @@
 /plugin marketplace add muratcankoylan/Agent-Skills-for-Context-Engineering
 
 # 安装 book-sft-pipeline 插件
-/plugin install book-sft-pipeline@context-engineering-marketplace
+/plugin install context-engineering@context-engineering-marketplace
 ```
 
 ### Cursor / Codex / IDE
