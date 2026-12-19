@@ -16,53 +16,53 @@
   "rubric": [
     {
       "id": "predicate",
-      "name": "Success predicate",
-      "two": "An adversarial reader can decide unambiguously whether an artifact satisfies it; quantifiers and scope explicit."
+      "name": "\u6210\u529f\u5224\u5b9a",
+      "two": "\u5bf9\u6297\u6027\u8bfb\u8005\u4e5f\u80fd\u660e\u786e\u5224\u65ad\u4ea7\u7269\u662f\u5426\u8fbe\u6807\uff1b\u91cf\u8bcd\u548c\u8303\u56f4\u6e05\u695a"
     },
     {
       "id": "definitions",
-      "name": "Definitions",
-      "two": "Every load-bearing term defined, degenerate cases settled."
+      "name": "\u5b9a\u4e49",
+      "two": "\u6240\u6709\u5173\u952e\u672f\u8bed\u5747\u5df2\u5b9a\u4e49\uff0c\u9000\u5316\u60c5\u5f62\u5df2\u6709\u5904\u7406\u65b9\u5f0f"
     },
     {
       "id": "non_counting",
-      "name": "Non-counting outcomes",
-      "two": "The plausible near misses for this specific problem are excluded by name."
+      "name": "\u4e0d\u8ba1\u4e3a\u5b8c\u6210\u7684\u7ed3\u679c",
+      "two": "\u660e\u786e\u6392\u9664\u4e86\u672c\u95ee\u9898\u4e2d\u7279\u522b\u5bb9\u6613\u51fa\u73b0\u7684\u8fd1\u4f3c\u6210\u679c"
     },
     {
       "id": "auditor",
-      "name": "Auditor checklist",
-      "two": "Enumerated, domain-specific failure modes including the circularity analogue."
+      "name": "\u5ba1\u67e5\u6e05\u5355",
+      "two": "\u5217\u51fa\u9886\u57df\u7279\u5b9a\u7684\u5931\u8d25\u6a21\u5f0f\uff0c\u5305\u62ec\u5faa\u73af\u8bba\u8bc1\u7684\u5bf9\u5e94\u60c5\u5f62"
     },
     {
       "id": "persistence_gate",
-      "name": "Persistence-verification pairing",
-      "two": "Every persistence instruction has a matching verification gate."
+      "name": "\u6301\u7eed\u6267\u884c\u4e0e\u9a8c\u8bc1\u914d\u5bf9",
+      "two": "\u6bcf\u6761\u6301\u7eed\u6267\u884c\u8981\u6c42\u90fd\u6709\u5bf9\u5e94\u7684\u9a8c\u8bc1\u95e8\u69db"
     },
     {
       "id": "return_condition",
-      "name": "Return condition",
-      "two": "A predicate over the artifact; fallback scoped to external budget exhaustion only."
+      "name": "\u8fd4\u56de\u6761\u4ef6",
+      "two": "\u4ee5\u4ea7\u7269\u5c5e\u6027\u4f5c\u51fa\u5224\u5b9a\uff1b\u4ec5\u5728\u5916\u90e8\u9884\u7b97\u8017\u5c3d\u65f6\u5141\u8bb8\u56de\u9000"
     },
     {
       "id": "diversity",
-      "name": "Diversity policy (parallel)",
-      "two": "Early independence, idea-keyed registry, blocked-route rules, late cross-pollination."
+      "name": "\u591a\u6837\u6027\u7b56\u7565\uff08\u5e76\u884c\uff09",
+      "two": "\u660e\u786e\u65e9\u671f\u72ec\u7acb\u3001\u6309\u601d\u8def\u767b\u8bb0\u3001\u53d7\u963b\u8def\u7ebf\u89c4\u5219\u548c\u540e\u671f\u4ea4\u53c9\u878d\u5408"
     },
     {
       "id": "reporting",
-      "name": "Reporting contract",
-      "two": "Concrete artifacts required; claims must trace to session evidence."
+      "name": "\u6c47\u62a5\u7ea6\u5b9a",
+      "two": "\u5fc5\u987b\u63d0\u4ea4\u5177\u4f53\u4ea7\u7269\uff1b\u4e3b\u5f20\u53ef\u8ffd\u6eaf\u5230\u8fd0\u884c\u8bc1\u636e"
     },
     {
       "id": "contamination",
-      "name": "Contamination guards",
-      "two": "Retrieval scope stated wherever result independence matters."
+      "name": "\u6c61\u67d3\u9632\u62a4",
+      "two": "\u53ea\u8981\u7ed3\u679c\u72ec\u7acb\u6027\u91cd\u8981\uff0c\u5c31\u8981\u8bf4\u660e\u68c0\u7d22\u8303\u56f4"
     },
     {
       "id": "harness",
-      "name": "Harness separation",
-      "two": "No hard constraint lives only in the prompt; budgets and permissions enforced outside."
+      "name": "\u4e0e\u8fd0\u884c\u6846\u67b6\u5206\u5de5",
+      "two": "\u786c\u6027\u7ea6\u675f\u4e0d\u80fd\u53ea\u5199\u5728\u63d0\u793a\u8bcd\u91cc\uff1b\u9884\u7b97\u548c\u6743\u9650\u987b\u7531\u5916\u90e8\u5f3a\u5236\u6267\u884c"
     }
   ],
   "pairs": [
