@@ -1,6 +1,6 @@
 ---
 name: book-sft-pipeline
-description: 从书籍创建有监督微调数据集和训练风格迁移模型的端到端系统。涵盖文本提取、智能分段、合成指令生成、Tinker 兼容输出、LoRA 训练和验证。
+description: "从书籍创建有监督微调数据集和训练风格迁移模型的端到端系统。涵盖文本提取、智能分段、合成指令生成、Tinker 兼容输出、LoRA 训练和验证。"
 version: 2.0.0
 ---
 
